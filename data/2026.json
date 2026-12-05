@@ -115446,7 +115446,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-05T14:59:59Z",
+    "timestamp": "2026-12-05T23:41:43Z",
     "city": "Sciacca",
     "radius": 5,
     "stations": [
@@ -115551,61 +115551,109 @@
         "openingHours": {}
       },
       {
-        "id": 51065,
-        "name": "SERVICE OIL DI SIMONE LA BELLA",
-        "brand": "Esso",
-        "address": "VIA CAPPUCCINI 153 - 92019 SCIACCA (AG)",
-        "lat": 37.516949426501576,
-        "lng": 13.07686717661147,
-        "insertDate": "2026-12-02T08:05:22+01:00",
+        "id": 42114,
+        "name": "Eni",
+        "brand": "AgipEni",
+        "address": "VIA CAPPUCCINI SNC - 92019 SCIACCA (AG)",
+        "lat": 37.51571907201272,
+        "lng": 13.077489719049026,
+        "insertDate": "2026-12-05T19:13:13+01:00",
         "fuels": [
           {
             "fuelId": 1,
             "name": "Benzina",
-            "price": 2.109,
+            "price": 2.105,
             "isSelf": false
           },
           {
             "fuelId": 1,
             "name": "Benzina",
-            "price": 1.899,
+            "price": 1.885,
             "isSelf": true
           },
           {
             "fuelId": 2,
             "name": "Gasolio",
-            "price": 2.389,
+            "price": 2.385,
             "isSelf": false
           },
           {
             "fuelId": 2,
             "name": "Gasolio",
-            "price": 2.179,
+            "price": 2.165,
             "isSelf": true
           },
           {
-            "fuelId": 327,
-            "name": "Supreme Diesel",
-            "price": 2.589,
+            "fuelId": 20,
+            "name": "Blue Diesel",
+            "price": 2.485,
             "isSelf": false
           },
           {
-            "fuelId": 327,
-            "name": "Supreme Diesel",
-            "price": 2.379,
+            "fuelId": 20,
+            "name": "Blue Diesel",
+            "price": 2.265,
             "isSelf": true
           }
         ],
         "phoneNumber": "",
         "email": "",
-        "company": "SERVICE OIL DI SIMONE LA BELLA",
+        "company": "IDROCARBURI SCIACCA S.A.S. DI IGNAZIO SANTANGELO & C.",
         "website": "",
-        "services": [
+        "services": [],
+        "openingHours": {}
+      },
+      {
+        "id": 42190,
+        "name": "Eni",
+        "brand": "AgipEni",
+        "address": "VIA DANTE S.N. - 92019 SCIACCA (AG)",
+        "lat": 37.50799022288548,
+        "lng": 13.07384071474985,
+        "insertDate": "2026-12-05T19:10:09+01:00",
+        "fuels": [
           {
-            "id": "6",
-            "description": "Bancomat"
+            "fuelId": 1,
+            "name": "Benzina",
+            "price": 2.105,
+            "isSelf": false
+          },
+          {
+            "fuelId": 1,
+            "name": "Benzina",
+            "price": 1.885,
+            "isSelf": true
+          },
+          {
+            "fuelId": 2,
+            "name": "Gasolio",
+            "price": 2.385,
+            "isSelf": false
+          },
+          {
+            "fuelId": 2,
+            "name": "Gasolio",
+            "price": 2.165,
+            "isSelf": true
+          },
+          {
+            "fuelId": 20,
+            "name": "Blue Diesel",
+            "price": 2.485,
+            "isSelf": false
+          },
+          {
+            "fuelId": 20,
+            "name": "Blue Diesel",
+            "price": 2.265,
+            "isSelf": true
           }
         ],
+        "phoneNumber": "",
+        "email": "",
+        "company": "IDROCARBURI SCIACCA S.A.S. DI IGNAZIO SANTANGELO & C.",
+        "website": "",
+        "services": [],
         "openingHours": {}
       },
       {
@@ -115615,7 +115663,7 @@
         "address": "115 dir Sud Occidentale Sicula, Km. 122,400, Agrigento - - 92019 SCIACCA (AG)",
         "lat": 37.50643407494444,
         "lng": 13.112709682209015,
-        "insertDate": "2026-12-01T06:30:42+01:00",
+        "insertDate": "2026-12-05T18:38:40+01:00",
         "fuels": [
           {
             "fuelId": 1,
@@ -115675,109 +115723,61 @@
         "openingHours": {}
       },
       {
-        "id": 42190,
-        "name": "Eni",
-        "brand": "AgipEni",
-        "address": "VIA DANTE S.N. - 92019 SCIACCA (AG)",
-        "lat": 37.50799022288548,
-        "lng": 13.07384071474985,
-        "insertDate": "2026-12-05T07:11:04+01:00",
+        "id": 51065,
+        "name": "SERVICE OIL DI SIMONE LA BELLA",
+        "brand": "Esso",
+        "address": "VIA CAPPUCCINI 153 - 92019 SCIACCA (AG)",
+        "lat": 37.516949426501576,
+        "lng": 13.07686717661147,
+        "insertDate": "2026-12-02T08:05:22+01:00",
         "fuels": [
           {
             "fuelId": 1,
             "name": "Benzina",
-            "price": 2.125,
+            "price": 2.109,
             "isSelf": false
           },
           {
             "fuelId": 1,
             "name": "Benzina",
-            "price": 1.905,
+            "price": 1.899,
             "isSelf": true
           },
           {
             "fuelId": 2,
             "name": "Gasolio",
-            "price": 2.405,
+            "price": 2.389,
             "isSelf": false
           },
           {
             "fuelId": 2,
             "name": "Gasolio",
-            "price": 2.185,
+            "price": 2.179,
             "isSelf": true
           },
           {
-            "fuelId": 20,
-            "name": "Blue Diesel",
-            "price": 2.505,
+            "fuelId": 327,
+            "name": "Supreme Diesel",
+            "price": 2.589,
             "isSelf": false
           },
           {
-            "fuelId": 20,
-            "name": "Blue Diesel",
-            "price": 2.285,
+            "fuelId": 327,
+            "name": "Supreme Diesel",
+            "price": 2.379,
             "isSelf": true
           }
         ],
         "phoneNumber": "",
         "email": "",
-        "company": "IDROCARBURI SCIACCA S.A.S. DI IGNAZIO SANTANGELO & C.",
+        "company": "SERVICE OIL DI SIMONE LA BELLA",
         "website": "",
-        "services": [],
-        "openingHours": {}
-      },
-      {
-        "id": 42114,
-        "name": "Eni",
-        "brand": "AgipEni",
-        "address": "VIA CAPPUCCINI SNC - 92019 SCIACCA (AG)",
-        "lat": 37.51571907201272,
-        "lng": 13.077489719049026,
-        "insertDate": "2026-12-04T07:05:04+01:00",
-        "fuels": [
+        "services": [
           {
-            "fuelId": 1,
-            "name": "Benzina",
-            "price": 2.125,
-            "isSelf": false
-          },
-          {
-            "fuelId": 1,
-            "name": "Benzina",
-            "price": 1.905,
-            "isSelf": true
-          },
-          {
-            "fuelId": 2,
-            "name": "Gasolio",
-            "price": 2.405,
-            "isSelf": false
-          },
-          {
-            "fuelId": 2,
-            "name": "Gasolio",
-            "price": 2.185,
-            "isSelf": true
-          },
-          {
-            "fuelId": 20,
-            "name": "Blue Diesel",
-            "price": 2.505,
-            "isSelf": false
-          },
-          {
-            "fuelId": 20,
-            "name": "Blue Diesel",
-            "price": 2.285,
-            "isSelf": true
+            "id": "6",
+            "description": "Bancomat"
           }
         ],
-        "phoneNumber": "",
-        "email": "",
-        "company": "IDROCARBURI SCIACCA S.A.S. DI IGNAZIO SANTANGELO & C.",
-        "website": "",
-        "services": [],
         "openingHours": {}
       },
       {

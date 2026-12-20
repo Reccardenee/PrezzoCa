@@ -129222,7 +129222,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-20T11:28:11Z",
+    "timestamp": "2026-12-20T16:37:53Z",
     "city": "Sciacca",
     "radius": 5,
     "stations": [
@@ -129674,13 +129674,13 @@
         "openingHours": {}
       },
       {
-        "id": 42114,
+        "id": 42190,
         "name": "Eni",
         "brand": "AgipEni",
-        "address": "VIA CAPPUCCINI SNC - 92019 SCIACCA (AG)",
-        "lat": 37.51571907201272,
-        "lng": 13.077489719049026,
-        "insertDate": "2026-12-19T07:01:54+01:00",
+        "address": "VIA DANTE S.N. - 92019 SCIACCA (AG)",
+        "lat": 37.50799022288548,
+        "lng": 13.07384071474985,
+        "insertDate": "2026-12-20T17:31:04+01:00",
         "fuels": [
           {
             "fuelId": 1,
@@ -129691,7 +129691,7 @@
           {
             "fuelId": 1,
             "name": "Benzina",
-            "price": 1.885,
+            "price": 1.875,
             "isSelf": true
           },
           {
@@ -129703,7 +129703,7 @@
           {
             "fuelId": 2,
             "name": "Gasolio",
-            "price": 2.145,
+            "price": 2.135,
             "isSelf": true
           },
           {
@@ -129715,7 +129715,7 @@
           {
             "fuelId": 20,
             "name": "Blue Diesel",
-            "price": 2.245,
+            "price": 2.235,
             "isSelf": true
           }
         ],
@@ -129727,13 +129727,13 @@
         "openingHours": {}
       },
       {
-        "id": 42190,
+        "id": 42114,
         "name": "Eni",
         "brand": "AgipEni",
-        "address": "VIA DANTE S.N. - 92019 SCIACCA (AG)",
-        "lat": 37.50799022288548,
-        "lng": 13.07384071474985,
-        "insertDate": "2026-12-19T07:01:19+01:00",
+        "address": "VIA CAPPUCCINI SNC - 92019 SCIACCA (AG)",
+        "lat": 37.51571907201272,
+        "lng": 13.077489719049026,
+        "insertDate": "2026-12-19T07:01:54+01:00",
         "fuels": [
           {
             "fuelId": 1,

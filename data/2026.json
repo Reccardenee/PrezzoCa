@@ -134123,7 +134123,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-25T12:55:17Z",
+    "timestamp": "2026-12-25T22:21:55Z",
     "city": "Sciacca",
     "radius": 5,
     "stations": [
@@ -134762,13 +134762,13 @@
         ]
       },
       {
-        "id": 42114,
+        "id": 42190,
         "name": "Eni",
         "brand": "AgipEni",
-        "address": "VIA CAPPUCCINI SNC - 92019 SCIACCA (AG)",
-        "lat": 37.51571907201272,
-        "lng": 13.077489719049026,
-        "insertDate": "2026-12-24T07:07:16+01:00",
+        "address": "VIA DANTE S.N. - 92019 SCIACCA (AG)",
+        "lat": 37.50799022288548,
+        "lng": 13.07384071474985,
+        "insertDate": "2026-12-25T21:57:56+01:00",
         "fuels": [
           {
             "fuelId": 1,
@@ -134815,13 +134815,13 @@
         "openingHours": {}
       },
       {
-        "id": 42190,
+        "id": 42114,
         "name": "Eni",
         "brand": "AgipEni",
-        "address": "VIA DANTE S.N. - 92019 SCIACCA (AG)",
-        "lat": 37.50799022288548,
-        "lng": 13.07384071474985,
-        "insertDate": "2026-12-24T07:04:22+01:00",
+        "address": "VIA CAPPUCCINI SNC - 92019 SCIACCA (AG)",
+        "lat": 37.51571907201272,
+        "lng": 13.077489719049026,
+        "insertDate": "2026-12-25T21:48:22+01:00",
         "fuels": [
           {
             "fuelId": 1,

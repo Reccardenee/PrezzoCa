@@ -139043,7 +139043,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-30T13:30:07Z",
+    "timestamp": "2026-12-30T23:09:59Z",
     "city": "Sciacca",
     "radius": 5,
     "stations": [
@@ -139501,7 +139501,7 @@
         "address": "LEONARDO SCIASCIA 1/E - 92019 SCIACCA (AG)",
         "lat": 37.51030544905536,
         "lng": 13.066942669110176,
-        "insertDate": "2026-12-21T12:28:46+01:00",
+        "insertDate": "2026-12-30T14:38:26+01:00",
         "fuels": [
           {
             "fuelId": 1,
@@ -139688,7 +139688,7 @@
         "address": "VIA DANTE S.N. - 92019 SCIACCA (AG)",
         "lat": 37.50799022288548,
         "lng": 13.07384071474985,
-        "insertDate": "2026-12-30T07:04:20+01:00",
+        "insertDate": "2026-12-30T19:40:11+01:00",
         "fuels": [
           {
             "fuelId": 1,
@@ -139741,7 +139741,7 @@
         "address": "VIA CAPPUCCINI SNC - 92019 SCIACCA (AG)",
         "lat": 37.51571907201272,
         "lng": 13.077489719049026,
-        "insertDate": "2026-12-30T06:58:07+01:00",
+        "insertDate": "2026-12-30T19:28:05+01:00",
         "fuels": [
           {
             "fuelId": 1,
